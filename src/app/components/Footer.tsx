@@ -13,17 +13,17 @@ export function Footer() {
             </p>
             <div className="flex space-x-4">
               <a
-                href="#"
+                href="https://www.instagram.com/maliparaisoo/"
                 className="bg-white/10 p-3 rounded-full hover:bg-[#E31E24] transition-colors"
               >
                 <Instagram className="w-5 h-5" />
               </a>
-              <a
+              {/* <a
                 href="#"
                 className="bg-white/10 p-3 rounded-full hover:bg-[#E31E24] transition-colors"
               >
                 <Facebook className="w-5 h-5" />
-              </a>
+              </a> */}
             </div>
           </div>
 
@@ -139,10 +139,10 @@ export function Footer() {
                 <Phone className="w-5 h-5 text-[#E31E24] flex-shrink-0" />
                 <span className="text-neutral-400">(82) 9 9628-0560</span>
               </li>
-              <li className="flex items-center space-x-3">
+              {/* <li className="flex items-center space-x-3">
                 <Mail className="w-5 h-5 text-[#E31E24] flex-shrink-0" />
                 <span className="text-neutral-400">contato@maliparaiso.com.br</span>
-              </li>
+              </li> */}
             </ul>
           </div>
         </div>
